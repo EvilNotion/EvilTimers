@@ -6,6 +6,10 @@ OK, so the reason I made Evil Timers in the first place was because I wanted a l
 
 I figured if this was something I needed for my stream, there's probably someone else out there who could use it too. So why not share it? I kept the whole plugin in a single JS file to make it easy for anyone to install and set up however they want.
 
+This is the timer I use for my Saturday night streams. There are nine milestones, some firing before the countdown reaches zero and others firing after it.
+
+![My Saturday night timer with nine milestones, an interactive timeline, and the effects for the selected milestone.](docs/images/saturday-intro-timer.png)
+
 ## Getting started
 
 1. [Download evilTimersPlugin.js](evilTimersPlugin.js).
