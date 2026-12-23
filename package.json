@@ -1,0 +1,19 @@
+{
+  "name": "evil-timers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Timers and milestone effects for Firebot.",
+  "license": "GPL-3.0-only",
+  "author": "EvilNotion",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --check evilTimersPlugin.js && node tests/test-runtime.cjs evilTimersPlugin.js",
+    "format": "prettier --write evilTimersPlugin.js tests/test-runtime.cjs README.md CONTRIBUTING.md package.json package-lock.json .github/workflows/test.yml",
+    "format:check": "prettier --check evilTimersPlugin.js tests/test-runtime.cjs README.md CONTRIBUTING.md package.json package-lock.json .github/workflows/test.yml"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}

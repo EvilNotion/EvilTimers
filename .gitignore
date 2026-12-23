@@ -1,0 +1,14 @@
+# Local and generated test data
+/tests/portable-test-*/
+/node_modules/
+/backups/
+/script-data/
+*.log
+.env
+.env.*
+evil_timers.json
+evil_timers.backup.json
+evil_timers.backup.json.tmp
+timers.json
+timers-backup.json
+display-groups.json
